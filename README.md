@@ -33,8 +33,8 @@ When I'm not debugging code, you’ll probably find me experimenting with electr
 ---
 
 ## 📫 Contact Me
-- **Email**: [your-email@example.com]
-- **GitHub**: [your-github-link]
-- **LinkedIn**: [your-linkedin-link]
+- **Email**: shauryasingh9003@gmail.com
+- **GitHub**: https://github.com/shaurXePo
+- **LinkedIn**: https://www.linkedin.com/in/shaurya-singh-983456373/
 
 > _"Turning ideas into circuits, and circuits into reality."_ ⚡
